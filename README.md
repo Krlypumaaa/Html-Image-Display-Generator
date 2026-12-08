@@ -29,4 +29,4 @@ honestly I just like how it looks with the colors also I think its cool how you 
 You will have to keep the html file in the same folder as the images and videos, and updating the gallery for new or deleted/moved images is a hassle. Also does not scan subdirectories. 
 
 ## Feedback
- *If you have any feedback, Ideas, or criticism, please feel free to start a [Discussion]https://github.com/Krlypumaaa/Html-Image-Display-Generator/discussions
+ *If you have any feedback, Ideas, or criticism, please feel free to start a [Discussion]https://github.com/Krlypumaaa/Html-Image-Display-Generator/discussions*
